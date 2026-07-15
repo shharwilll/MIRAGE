@@ -1,0 +1,41 @@
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+*.pyc
+__pycache__/
+
+# Node Modules and Build folders
+node_modules/
+dist/
+build/
+.svelte-kit/
+.next/
+out/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local system configuration
+*.local
+logs/
+*.log
+sqlite.db
+db.sqlite3

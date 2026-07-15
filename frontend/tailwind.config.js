@@ -1,0 +1,83 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: "#fcf9f8",
+        surface: "#ffffff",
+        "surface-dim": "#dcd9d9",
+        "surface-bright": "#fcf9f8",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f6f3f2",
+        "surface-container": "#f0eded",
+        "surface-container-high": "#eae7e7",
+        "surface-container-highest": "#e5e2e1",
+        "surface-variant": "#e5e2e1",
+        "surface-tint": "#326574",
+        primary: "#306372",
+        "primary-container": "#4a7c8c",
+        "primary-fixed": "#b7eafd",
+        "primary-fixed-dim": "#9ccee0",
+        "on-primary-fixed": "#001f27",
+        "on-primary-fixed-variant": "#154d5c",
+        "inverse-primary": "#9ccee0",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#fcfeff",
+        secondary: "#5e5f5c",
+        "secondary-container": "#e1e0dc",
+        "secondary-fixed": "#e3e2de",
+        "secondary-fixed-dim": "#c7c6c3",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#626360",
+        "on-secondary-fixed": "#1b1c1a",
+        "on-secondary-fixed-variant": "#464744",
+        tertiary: "#5e5c5a",
+        "tertiary-container": "#777572",
+        "tertiary-fixed": "#e6e2de",
+        "tertiary-fixed-dim": "#c9c6c2",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#fffdff",
+        "on-tertiary-fixed": "#1c1c19",
+        "on-tertiary-fixed-variant": "#484744",
+        outline: "#70787b",
+        "outline-variant": "#c0c8cb",
+        "on-surface": "#1c1b1b",
+        "on-surface-variant": "#40484b",
+        "on-background": "#1c1b1b",
+        "inverse-surface": "#313030",
+        "inverse-on-surface": "#f3f0ef",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+        "on-error-container": "#93000a",
+        "on-error": "#ffffff",
+        
+        // Retain compatibility with existing color variables if any page uses them
+        mutedBorder: "#c0c8cb",
+        accentCyan: "#306372",
+        riskLow: "#10B981",
+        riskMedium: "#F59E0B",
+        riskHigh: "#ba1a1a",
+      },
+      borderRadius: {
+        DEFAULT: "0.125rem",
+        lg: "0.25rem",
+        xl: "0.5rem",
+        full: "0.75rem"
+      },
+      spacing: {
+        gutter: "24px",
+        unit: "8px",
+        "margin-mobile": "16px",
+        "margin-tablet": "32px",
+        "margin-desktop": "64px",
+        "container-max": "1440px"
+      }
+    },
+  },
+  plugins: [],
+}
+

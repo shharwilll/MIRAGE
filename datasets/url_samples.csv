@@ -1,0 +1,31 @@
+id,label,url,category,expected_risk_level,expected_red_flags,notes
+url_risky_001,risky_like,http://verify-account.example.test/login,login_verification,High,"[""Insecure HTTP link"",""Suspicious keyword 'verify-account' in domain""]",HTTP login verification portal
+url_risky_002,risky_like,https://student-scholarship-confirm.example.test/verify,scholarship_claim,Medium,"[""Suspicious keyword 'scholarship-confirm' in domain""]",HTTPS scholarship verify page
+url_risky_003,risky_like,http://192.0.2.10/login,login_verification,High,"[""Insecure HTTP link"",""Direct IP address used instead of domain""",""Credential input keyword 'login' in path""]",Direct IP address host login page
+url_risky_004,risky_like,https://secure-login-example.test/account/verify,login_verification,Medium,"[""Suspicious keyword 'secure-login-example' in domain""]",HTTPS login verification check
+url_risky_005,risky_like,http://paypаl.example.com/login,login_verification,Critical,"[""Insecure HTTP link"",""Homograph character spoofing detected"",""Suspicious subdomain mimics brand""",""Credential input keyword 'login' in path""]",Homograph spoofing page
+url_risky_006,risky_like,http://micrоsoft.example.com/office-update,login_verification,Critical,"[""Insecure HTTP link"",""Homograph character spoofing detected"",""Suspicious subdomain mimics brand""]",Homograph spoofing Microsoft update
+url_risky_007,risky_like,http://login.verification.secure.bank.com-verify.example.com/auth,login_verification,High,"[""Insecure HTTP link"",""Layered subdomains (excessive dots)"",""Suspicious domain prefix 'com-verify'""",""Credential input keyword 'login' in subdomain""]",Subdomain layering spoof
+url_risky_008,risky_like,http://10.0.0.1/reset-password,password_reset,High,"[""Insecure HTTP link"",""Direct IP address used instead of domain"",""Suspicious keyword 'reset-password' in path""]",Private IP address reset page
+url_risky_009,risky_like,http://rewards-program.example.test/claim,scholarship_claim,High,"[""Insecure HTTP link"",""Suspicious keyword 'rewards-program' in domain""]",HTTP rewards claim landing
+url_risky_010,risky_like,http://secure-login-update-account-verification-support.example.net/,login_verification,High,"[""Insecure HTTP link"",""Extremely long domain name"",""Excessive security keywords in domain""]",Long domain keyword stuffing
+url_risky_011,risky_like,http://netflix.com-cancel-subscription.example.org/account,payment_confirmation,High,"[""Insecure HTTP link"",""Suspicious domain prefix 'com-cancel-subscription'""",""Brand mimicry in subdomain"""]",Subscription cancel fake portal
+url_risky_012,risky_like,http://office365-login.example.com:8080/reset,password_reset,High,"[""Insecure HTTP link"",""Non-standard HTTP port (8080) used"",""Suspicious keyword 'office365-login' in domain""]",Non-standard port credential harvesting
+url_risky_013,risky_like,http://invoice-download-pdf.example.com/invoice.exe,delivery_tracking,High,"[""Insecure HTTP link"",""Executable file extension '.exe' in path""",""Suspicious invoice download""]",Executable script delivery URL
+url_risky_014,risky_like,http://pay-tuition-fees-wire.university.example.test/fees,payment_confirmation,High,"[""Insecure HTTP link"",""Suspicious payment wire keyword in domain""]",HTTP academic wire payment link
+url_risky_015,risky_like,http://webmail.portal-access-verification.example.net/auth,login_verification,High,"[""Insecure HTTP link"",""Suspicious portal verification keyword in domain""]",HTTP webmail session renew link
+url_safe_016,safe,https://docs.example.org/getting-started,documentation,Low,"[]",Standard HTTPS documentation link
+url_safe_017,safe,https://university.example/events/security-awareness,academic_resource,Low,"[]",Standard academic event info
+url_safe_018,safe,https://portal.example.edu/library-notice,safe_portal,Low,"[]",Secure educational portal library check
+url_safe_019,safe,https://example.com/,documentation,Low,"[]",Reserved default example domain
+url_safe_020,safe,https://portal.university.example.edu/grades,safe_portal,Low,"[]",Standard secure student grade page
+url_safe_021,safe,https://blog.example.com/cybersecurity-tips,documentation,Low,"[]",Secure corporate blog page
+url_safe_022,safe,https://handbook.corporate-office.example.com/policies,documentation,Low,"[]",Secure corporate policy handbook
+url_safe_023,safe,https://git.project-repo.example.com/mirage,academic_resource,Low,"[]",Secure developer source repository link
+url_safe_024,safe,https://library.university.example.edu/search,safe_portal,Low,"[]",Secure campus library search engine
+url_safe_025,safe,https://support.example.com/help/faq,documentation,Low,"[]",Secure brand customer support FAQ
+url_safe_026,safe,https://community.developer-community.example.org/forum,documentation,Low,"[]",Standard secure developer community forum
+url_safe_027,safe,https://university.example/courses/cs301,academic_resource,Low,"[]",Campus course page for CS301
+url_safe_028,safe,https://portal.example.edu/class-schedule,safe_portal,Low,"[]",Secure student schedule page
+url_safe_029,safe,https://docs.example.org/api-reference,documentation,Low,"[]",Standard secure technical documentation
+url_safe_030,safe,https://university.example/home,safe_portal,Low,"[]",Secure university homepage
